@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1006,
+  "structure": "umbrella",
+  "slug": "garagedoorrepairsinbrisbane-156",
+  "project": "garage-door-repairs-brisbane-budget-tips-721bfb619d0a4db53b1da8",
+  "parent_t1_ref": "garagedoorrepairsinbrisbane-017",
+  "node_role": "buffer",
+  "money_target": "garagedoorrepairsinbrisbane.com.au",
+  "primary_kw": "garage door repairs brisbane budget tips",
+  "intended_url": "https://sitesau.github.io/garagedoorrepairsinbrisbane-156/",
+  "tier": "T2",
+  "writeback_nonce": "c98b66a93ccac3bd",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/garage-door-repairs-brisbane-017/",
+      "anchor": "the garage door repairs brisbane overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
